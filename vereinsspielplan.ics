@@ -4,48 +4,6 @@ PRODID:-//FV Neuhausen//DE
 X-WR-CALNAME:FV Neuhausen Spiele
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Herren SV Böblingen - FV Neuhausen
-DTSTART;TZID=Europe/Berlin:20261129T133000
-DTEND;TZID=Europe/Berlin:20261129T153000
-UID:355923159@fv-neuhausen
-DESCRIPTION:Landesliga\nSpielort: Kunstrasenplatz\, An der S-Bahnhaltestel
- lte Goldberg - Kunstrasen\, Silberweg/Vaihinger Str.\, 71032 Böblingen So
- nntag\, 06.12.2026 - 14:30 Uhr\nGoogle Maps: https://www.google.com/maps/s
- earch/?api=1&query=Kunstrasenplatz%2C+An+der+S-Bahnhaltestellte+Goldberg+-
- +Kunstrasen%2C+Silberweg%2FVaihinger+Str.%2C+71032+B%C3%B6blingen+Sonntag%
- 2C+06.12.2026+-+14%3A30+Uhr\nQuelle: https://www.fussball.de/verein/fv-spf
- r-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
-LOCATION:Kunstrasenplatz\, An der S-Bahnhaltestellte Goldberg - Kunstrasen
- \, Silberweg/Vaihinger Str.\, 71032 Böblingen Sonntag\, 06.12.2026 - 14:3
- 0 Uhr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FV Neuhausen 1 - SPV 05 Nürtingen
-DTSTART;TZID=Europe/Berlin:20261129T133700
-DTEND;TZID=Europe/Berlin:20261129T153700
-UID:563104002@fv-neuhausen
-DESCRIPTION:Hallen-Bezirksturnier\nSpielort: Auwiesen\, 72654 Neckartenzli
- ngen Sonntag\nGoogle Maps: https://www.google.com/maps/search/?api=1&query
- =Auwiesen%2C+72654+Neckartenzlingen+Sonntag\nQuelle: https://www.fussball.
- de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPG
- ND5I
-LOCATION:Auwiesen\, 72654 Neckartenzlingen Sonntag
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Herren FV Neuhausen 2 - VfB Oberesslingen/Zell
-DTSTART;TZID=Europe/Berlin:20261129T143000
-DTEND;TZID=Europe/Berlin:20261129T163000
-UID:356082110@fv-neuhausen
-DESCRIPTION:Kreisliga A\; Kreisliga\nSpielort: Stadion Neuhausen\, Schloß
- str. 80\, 73765 Neuhausen auf den Fildern Sonntag\, 06.12.2026 - 14:30 Uhr
- \nGoogle Maps: https://www.google.com/maps/search/?api=1&query=Stadion+Neu
- hausen%2C+Schlo%C3%9Fstr.+80%2C+73765+Neuhausen+auf+den+Fildern+Sonntag%2C
- +06.12.2026+-+14%3A30+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-
- neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
-LOCATION:Stadion Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fild
- ern Sonntag\, 06.12.2026 - 14:30 Uhr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TSV Denkendorf - SGM Neuhausen/Wolfschlugen 1
 DTSTART;TZID=Europe/Berlin:20261205T121500
 DTEND;TZID=Europe/Berlin:20261205T141500
@@ -59,13 +17,13 @@ DTSTART;TZID=Europe/Berlin:20261206T140000
 DTEND;TZID=Europe/Berlin:20261206T160000
 UID:355923163@fv-neuhausen
 DESCRIPTION:Landesliga\nSpielort: Stadion Neuhausen\, Schloßstr. 80\, 737
- 65 Neuhausen auf den Fildern Mittwoch\, 20.01.2027 - 20:00 Uhr\nGoogle Map
- s: https://www.google.com/maps/search/?api=1&query=Stadion+Neuhausen%2C+Sc
- hlo%C3%9Fstr.+80%2C+73765+Neuhausen+auf+den+Fildern+Mittwoch%2C+20.01.2027
- +-+20%3A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-w
- uerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
+ 65 Neuhausen auf den Fildern Samstag\, 23.01.2027 - 14:00 Uhr\nGoogle Maps
+ : https://www.google.com/maps/search/?api=1&query=Stadion+Neuhausen%2C+Sch
+ lo%C3%9Fstr.+80%2C+73765+Neuhausen+auf+den+Fildern+Samstag%2C+23.01.2027+-
+ +14%3A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wue
+ rttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Stadion Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fild
- ern Mittwoch\, 20.01.2027 - 20:00 Uhr
+ ern Samstag\, 23.01.2027 - 14:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herren TSV Wäldenbronn-Esslingen - FV Neuhausen 2
@@ -74,13 +32,13 @@ DTEND;TZID=Europe/Berlin:20261206T160000
 UID:356082115@fv-neuhausen
 DESCRIPTION:Kreisliga A\; Kreisliga\nSpielort: Kunstrasenplatz\, Kunstrase
  n Schulzentrum Nord\, Barbarossastr. 85\, 73732 Esslingen am Neckar Sonnta
- g\, 24.01.2027 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/searc
+ g\, 17.01.2027 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/searc
  h/?api=1&query=Kunstrasenplatz%2C+Kunstrasen+Schulzentrum+Nord%2C+Barbaros
- sastr.+85%2C+73732+Esslingen+am+Neckar+Sonntag%2C+24.01.2027+-+14%3A00+Uhr
+ sastr.+85%2C+73732+Esslingen+am+Neckar+Sonntag%2C+17.01.2027+-+14%3A00+Uhr
  \nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/
  id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Kunstrasenplatz\, Kunstrasen Schulzentrum Nord\, Barbarossastr. 8
- 5\, 73732 Esslingen am Neckar Sonntag\, 24.01.2027 - 14:00 Uhr
+ 5\, 73732 Esslingen am Neckar Sonntag\, 17.01.2027 - 14:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SGM TV Unterboihingen/TSV Köngen 2 - FV Neuhausen 1
@@ -88,14 +46,53 @@ DTSTART;TZID=Europe/Berlin:20261212T100000
 DTEND;TZID=Europe/Berlin:20261212T120000
 UID:550041233@fv-neuhausen
 DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Kunstr
- asen am Speck\, Speckweg 21\, 73240 Wendlingen am Neckar Sonntag\, 13.12.2
- 026 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/search/?api=1&qu
- ery=Kunstrasenplatz%2C+Kunstrasen+am+Speck%2C+Speckweg+21%2C+73240+Wendlin
- gen+am+Neckar+Sonntag%2C+13.12.2026+-+14%3A00+Uhr\nQuelle: https://www.fus
- sball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG0
- 8LVUPGND5I
+ asen am Speck\, Speckweg 21\, 73240 Wendlingen am Neckar Legende Drucken K
+ ürzel bei einem Spiel u (U) Sportgerichtsurteil (bestätigt) Annuliert An
+ nullierung v (V) Verwaltungsentscheid (bestätigt) Absetzung Spielabsetzun
+ g w (W) Wertung Spielinstanz (bestätigt) Ausfall Spielausfall t (T) Tests
+ piel (bestätigt) Abbruch Spielabbruch zg. Diese Mannschaft wurde zurückg
+ ezogen\, die Ergebnisse werden aber eingerechnet. Nichtantritt BEIDE nicht
+  angetretene Mannschaften Nichtantritt HEIM nicht angetreten HEIM-Mannscha
+ ft Nichtantritt GAST nicht angetreten GAST-Mannschaft nV nach Verlängerun
+ g nE nach Elfmeterschießen Sonstiges ** Die Anstoßzeit steht noch nicht 
+ fest oder ist nicht bekannt. o.E. Keine Ergebnisanzeige\, da die Staffel n
+ icht im Leistungsbetrieb spielt. oW Mannschaften mit diesem Kennzeichen sp
+ ielen außer Konkurrenz. Ergebnis bestätigt Live Liveticker SPIELFREI An 
+ diesem Datum hat die Mannschaft spielfrei. Spielbericht vorhanden Foto ode
+ r Video vorhanden Livestream oder Highlights vorhanden vorläufiges Spiel
+ \nGoogle Maps: https://www.google.com/maps/search/?api=1&query=Kunstrasenp
+ latz%2C+Kunstrasen+am+Speck%2C+Speckweg+21%2C+73240+Wendlingen+am+Neckar+L
+ egende+Drucken+K%C3%BCrzel+bei+einem+Spiel+u+%28U%29+Sportgerichtsurteil+%
+ 28best%C3%A4tigt%29+Annuliert+Annullierung+v+%28V%29+Verwaltungsentscheid+
+ %28best%C3%A4tigt%29+Absetzung+Spielabsetzung+w+%28W%29+Wertung+Spielinsta
+ nz+%28best%C3%A4tigt%29+Ausfall+Spielausfall+t+%28T%29+Testspiel+%28best%C
+ 3%A4tigt%29+Abbruch+Spielabbruch+zg.+Diese+Mannschaft+wurde+zur%C3%BCckgez
+ ogen%2C+die+Ergebnisse+werden+aber+eingerechnet.+Nichtantritt+BEIDE+nicht+
+ angetretene+Mannschaften+Nichtantritt+HEIM+nicht+angetreten+HEIM-Mannschaf
+ t+Nichtantritt+GAST+nicht+angetreten+GAST-Mannschaft+nV+nach+Verl%C3%A4nge
+ rung+nE+nach+Elfmeterschie%C3%9Fen+Sonstiges+%2A%2A+Die+Ansto%C3%9Fzeit+st
+ eht+noch+nicht+fest+oder+ist+nicht+bekannt.+o.E.+Keine+Ergebnisanzeige%2C+
+ da+die+Staffel+nicht+im+Leistungsbetrieb+spielt.+oW+Mannschaften+mit+diese
+ m+Kennzeichen+spielen+au%C3%9Fer+Konkurrenz.+Ergebnis+best%C3%A4tigt+Live+
+ Liveticker+SPIELFREI+An+diesem+Datum+hat+die+Mannschaft+spielfrei.+Spielbe
+ richt+vorhanden+Foto+oder+Video+vorhanden+Livestream+oder+Highlights+vorha
+ nden+vorl%C3%A4ufiges+Spiel\nQuelle: https://www.fussball.de/verein/fv-spf
+ r-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Kunstrasenplatz\, Kunstrasen am Speck\, Speckweg 21\, 73240 Wendl
- ingen am Neckar Sonntag\, 13.12.2026 - 14:00 Uhr
+ ingen am Neckar Legende Drucken Kürzel bei einem Spiel u (U) Sportgericht
+ surteil (bestätigt) Annuliert Annullierung v (V) Verwaltungsentscheid (be
+ stätigt) Absetzung Spielabsetzung w (W) Wertung Spielinstanz (bestätigt)
+  Ausfall Spielausfall t (T) Testspiel (bestätigt) Abbruch Spielabbruch zg
+ . Diese Mannschaft wurde zurückgezogen\, die Ergebnisse werden aber einge
+ rechnet. Nichtantritt BEIDE nicht angetretene Mannschaften Nichtantritt HE
+ IM nicht angetreten HEIM-Mannschaft Nichtantritt GAST nicht angetreten GAS
+ T-Mannschaft nV nach Verlängerung nE nach Elfmeterschießen Sonstiges ** 
+ Die Anstoßzeit steht noch nicht fest oder ist nicht bekannt. o.E. Keine E
+ rgebnisanzeige\, da die Staffel nicht im Leistungsbetrieb spielt. oW Manns
+ chaften mit diesem Kennzeichen spielen außer Konkurrenz. Ergebnis bestät
+ igt Live Liveticker SPIELFREI An diesem Datum hat die Mannschaft spielfrei
+ . Spielbericht vorhanden Foto oder Video vorhanden Livestream oder Highlig
+ hts vorhanden vorläufiges Spiel
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SGM Neuhausen/Wolfschlugen 1 - Hallenturnier 10 30-14 00
@@ -587,6 +584,59 @@ LOCATION:Stadion Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fild
  n vorläufiges Spiel
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Herren TSV Bernhausen - FV Neuhausen
+DTSTART;TZID=Europe/Berlin:20270319T193000
+DTEND;TZID=Europe/Berlin:20270319T213000
+UID:355923204@fv-neuhausen
+DESCRIPTION:Landesliga\nSpielort: stadion\, Dombasler Str. 8\, 70794 Filde
+ rstadt Mehr laden Legende Drucken Kürzel bei einem Spiel u (U) Sportgeric
+ htsurteil (bestätigt) Annuliert Annullierung v (V) Verwaltungsentscheid (
+ bestätigt) Absetzung Spielabsetzung w (W) Wertung Spielinstanz (bestätig
+ t) Ausfall Spielausfall t (T) Testspiel (bestätigt) Abbruch Spielabbruch 
+ zg. Diese Mannschaft wurde zurückgezogen\, die Ergebnisse werden aber ein
+ gerechnet. Nichtantritt BEIDE nicht angetretene Mannschaften Nichtantritt 
+ HEIM nicht angetreten HEIM-Mannschaft Nichtantritt GAST nicht angetreten G
+ AST-Mannschaft nV nach Verlängerung nE nach Elfmeterschießen Sonstiges *
+ * Die Anstoßzeit steht noch nicht fest oder ist nicht bekannt. o.E. Keine
+  Ergebnisanzeige\, da die Staffel nicht im Leistungsbetrieb spielt. oW Man
+ nschaften mit diesem Kennzeichen spielen außer Konkurrenz. Ergebnis best
+ ätigt Live Liveticker SPIELFREI An diesem Datum hat die Mannschaft spielf
+ rei. Spielbericht vorhanden Foto oder Video vorhanden Livestream oder High
+ lights vorhanden vorläufiges Spiel\nGoogle Maps: https://www.google.com/m
+ aps/search/?api=1&query=stadion%2C+Dombasler+Str.+8%2C+70794+Filderstadt+M
+ ehr+laden+Legende+Drucken+K%C3%BCrzel+bei+einem+Spiel+u+%28U%29+Sportgeric
+ htsurteil+%28best%C3%A4tigt%29+Annuliert+Annullierung+v+%28V%29+Verwaltung
+ sentscheid+%28best%C3%A4tigt%29+Absetzung+Spielabsetzung+w+%28W%29+Wertung
+ +Spielinstanz+%28best%C3%A4tigt%29+Ausfall+Spielausfall+t+%28T%29+Testspie
+ l+%28best%C3%A4tigt%29+Abbruch+Spielabbruch+zg.+Diese+Mannschaft+wurde+zur
+ %C3%BCckgezogen%2C+die+Ergebnisse+werden+aber+eingerechnet.+Nichtantritt+B
+ EIDE+nicht+angetretene+Mannschaften+Nichtantritt+HEIM+nicht+angetreten+HEI
+ M-Mannschaft+Nichtantritt+GAST+nicht+angetreten+GAST-Mannschaft+nV+nach+Ve
+ rl%C3%A4ngerung+nE+nach+Elfmeterschie%C3%9Fen+Sonstiges+%2A%2A+Die+Ansto%C
+ 3%9Fzeit+steht+noch+nicht+fest+oder+ist+nicht+bekannt.+o.E.+Keine+Ergebnis
+ anzeige%2C+da+die+Staffel+nicht+im+Leistungsbetrieb+spielt.+oW+Mannschafte
+ n+mit+diesem+Kennzeichen+spielen+au%C3%9Fer+Konkurrenz.+Ergebnis+best%C3%A
+ 4tigt+Live+Liveticker+SPIELFREI+An+diesem+Datum+hat+die+Mannschaft+spielfr
+ ei.+Spielbericht+vorhanden+Foto+oder+Video+vorhanden+Livestream+oder+Highl
+ ights+vorhanden+vorl%C3%A4ufiges+Spiel\nQuelle: https://www.fussball.de/ve
+ rein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
+LOCATION:stadion\, Dombasler Str. 8\, 70794 Filderstadt Mehr laden Legende
+  Drucken Kürzel bei einem Spiel u (U) Sportgerichtsurteil (bestätigt) An
+ nuliert Annullierung v (V) Verwaltungsentscheid (bestätigt) Absetzung Spi
+ elabsetzung w (W) Wertung Spielinstanz (bestätigt) Ausfall Spielausfall t
+  (T) Testspiel (bestätigt) Abbruch Spielabbruch zg. Diese Mannschaft wurd
+ e zurückgezogen\, die Ergebnisse werden aber eingerechnet. Nichtantritt B
+ EIDE nicht angetretene Mannschaften Nichtantritt HEIM nicht angetreten HEI
+ M-Mannschaft Nichtantritt GAST nicht angetreten GAST-Mannschaft nV nach Ve
+ rlängerung nE nach Elfmeterschießen Sonstiges ** Die Anstoßzeit steht n
+ och nicht fest oder ist nicht bekannt. o.E. Keine Ergebnisanzeige\, da die
+  Staffel nicht im Leistungsbetrieb spielt. oW Mannschaften mit diesem Kenn
+ zeichen spielen außer Konkurrenz. Ergebnis bestätigt Live Liveticker SPI
+ ELFREI An diesem Datum hat die Mannschaft spielfrei. Spielbericht vorhande
+ n Foto oder Video vorhanden Livestream oder Highlights vorhanden vorläufi
+ ges Spiel
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Herren FV Neuhausen 2 - ASV Aichwald
 DTSTART;TZID=Europe/Berlin:20270321T150000
 DTEND;TZID=Europe/Berlin:20270321T170000
@@ -606,52 +656,66 @@ DTSTART;TZID=Europe/Berlin:20270404T153000
 DTEND;TZID=Europe/Berlin:20270404T173000
 UID:356082166@fv-neuhausen
 DESCRIPTION:Kreisliga A\; Kreisliga\nSpielort: Stadion Waldheim\, Neuffens
- tr. 87\, 73734 Esslingen am Neckar Mehr laden Legende Drucken Kürzel bei 
- einem Spiel u (U) Sportgerichtsurteil (bestätigt) Annuliert Annullierung 
- v (V) Verwaltungsentscheid (bestätigt) Absetzung Spielabsetzung w (W) Wer
- tung Spielinstanz (bestätigt) Ausfall Spielausfall t (T) Testspiel (best
- ätigt) Abbruch Spielabbruch zg. Diese Mannschaft wurde zurückgezogen\, d
- ie Ergebnisse werden aber eingerechnet. Nichtantritt BEIDE nicht angetrete
- ne Mannschaften Nichtantritt HEIM nicht angetreten HEIM-Mannschaft Nichtan
- tritt GAST nicht angetreten GAST-Mannschaft nV nach Verlängerung nE nach 
- Elfmeterschießen Sonstiges ** Die Anstoßzeit steht noch nicht fest oder 
- ist nicht bekannt. o.E. Keine Ergebnisanzeige\, da die Staffel nicht im Le
- istungsbetrieb spielt. oW Mannschaften mit diesem Kennzeichen spielen auß
- er Konkurrenz. Ergebnis bestätigt Live Liveticker SPIELFREI An diesem Dat
- um hat die Mannschaft spielfrei. Spielbericht vorhanden Foto oder Video vo
- rhanden Livestream oder Highlights vorhanden vorläufiges Spiel\nGoogle Ma
- ps: https://www.google.com/maps/search/?api=1&query=Stadion+Waldheim%2C+Ne
- uffenstr.+87%2C+73734+Esslingen+am+Neckar+Mehr+laden+Legende+Drucken+K%C3%
- BCrzel+bei+einem+Spiel+u+%28U%29+Sportgerichtsurteil+%28best%C3%A4tigt%29+
- Annuliert+Annullierung+v+%28V%29+Verwaltungsentscheid+%28best%C3%A4tigt%29
- +Absetzung+Spielabsetzung+w+%28W%29+Wertung+Spielinstanz+%28best%C3%A4tigt
- %29+Ausfall+Spielausfall+t+%28T%29+Testspiel+%28best%C3%A4tigt%29+Abbruch+
- Spielabbruch+zg.+Diese+Mannschaft+wurde+zur%C3%BCckgezogen%2C+die+Ergebnis
- se+werden+aber+eingerechnet.+Nichtantritt+BEIDE+nicht+angetretene+Mannscha
- ften+Nichtantritt+HEIM+nicht+angetreten+HEIM-Mannschaft+Nichtantritt+GAST+
- nicht+angetreten+GAST-Mannschaft+nV+nach+Verl%C3%A4ngerung+nE+nach+Elfmete
- rschie%C3%9Fen+Sonstiges+%2A%2A+Die+Ansto%C3%9Fzeit+steht+noch+nicht+fest+
- oder+ist+nicht+bekannt.+o.E.+Keine+Ergebnisanzeige%2C+da+die+Staffel+nicht
- +im+Leistungsbetrieb+spielt.+oW+Mannschaften+mit+diesem+Kennzeichen+spiele
- n+au%C3%9Fer+Konkurrenz.+Ergebnis+best%C3%A4tigt+Live+Liveticker+SPIELFREI
- +An+diesem+Datum+hat+die+Mannschaft+spielfrei.+Spielbericht+vorhanden+Foto
- +oder+Video+vorhanden+Livestream+oder+Highlights+vorhanden+vorl%C3%A4ufige
- s+Spiel\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wuerttem
+ tr. 87\, 73734 Esslingen am Neckar Sonntag\, 11.04.2027 - 13:00 Uhr\nGoogl
+ e Maps: https://www.google.com/maps/search/?api=1&query=Stadion+Waldheim%2
+ C+Neuffenstr.+87%2C+73734+Esslingen+am+Neckar+Sonntag%2C+11.04.2027+-+13%3
+ A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wuerttem
  berg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
-LOCATION:Stadion Waldheim\, Neuffenstr. 87\, 73734 Esslingen am Neckar Meh
- r laden Legende Drucken Kürzel bei einem Spiel u (U) Sportgerichtsurteil 
- (bestätigt) Annuliert Annullierung v (V) Verwaltungsentscheid (bestätigt
- ) Absetzung Spielabsetzung w (W) Wertung Spielinstanz (bestätigt) Ausfall
-  Spielausfall t (T) Testspiel (bestätigt) Abbruch Spielabbruch zg. Diese 
- Mannschaft wurde zurückgezogen\, die Ergebnisse werden aber eingerechnet.
-  Nichtantritt BEIDE nicht angetretene Mannschaften Nichtantritt HEIM nicht
-  angetreten HEIM-Mannschaft Nichtantritt GAST nicht angetreten GAST-Mannsc
- haft nV nach Verlängerung nE nach Elfmeterschießen Sonstiges ** Die Anst
- oßzeit steht noch nicht fest oder ist nicht bekannt. o.E. Keine Ergebnisa
- nzeige\, da die Staffel nicht im Leistungsbetrieb spielt. oW Mannschaften 
- mit diesem Kennzeichen spielen außer Konkurrenz. Ergebnis bestätigt Live
-  Liveticker SPIELFREI An diesem Datum hat die Mannschaft spielfrei. Spielb
- ericht vorhanden Foto oder Video vorhanden Livestream oder Highlights vorh
- anden vorläufiges Spiel
+LOCATION:Stadion Waldheim\, Neuffenstr. 87\, 73734 Esslingen am Neckar Son
+ ntag\, 11.04.2027 - 13:00 Uhr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Herren FV Neuhausen 2 - SG Eintracht Sirnau
+DTSTART;TZID=Europe/Berlin:20270411T130000
+DTEND;TZID=Europe/Berlin:20270411T150000
+UID:356082172@fv-neuhausen
+DESCRIPTION:Kreisliga A\; Kreisliga\nSpielort: Stadion Neuhausen\, Schloß
+ str. 80\, 73765 Neuhausen auf den Fildern Mehr laden Legende Drucken Kürz
+ el bei einem Spiel u (U) Sportgerichtsurteil (bestätigt) Annuliert Annull
+ ierung v (V) Verwaltungsentscheid (bestätigt) Absetzung Spielabsetzung w 
+ (W) Wertung Spielinstanz (bestätigt) Ausfall Spielausfall t (T) Testspiel
+  (bestätigt) Abbruch Spielabbruch zg. Diese Mannschaft wurde zurückgezog
+ en\, die Ergebnisse werden aber eingerechnet. Nichtantritt BEIDE nicht ang
+ etretene Mannschaften Nichtantritt HEIM nicht angetreten HEIM-Mannschaft N
+ ichtantritt GAST nicht angetreten GAST-Mannschaft nV nach Verlängerung nE
+  nach Elfmeterschießen Sonstiges ** Die Anstoßzeit steht noch nicht fest
+  oder ist nicht bekannt. o.E. Keine Ergebnisanzeige\, da die Staffel nicht
+  im Leistungsbetrieb spielt. oW Mannschaften mit diesem Kennzeichen spiele
+ n außer Konkurrenz. Ergebnis bestätigt Live Liveticker SPIELFREI An dies
+ em Datum hat die Mannschaft spielfrei. Spielbericht vorhanden Foto oder Vi
+ deo vorhanden Livestream oder Highlights vorhanden vorläufiges Spiel\nGoo
+ gle Maps: https://www.google.com/maps/search/?api=1&query=Stadion+Neuhause
+ n%2C+Schlo%C3%9Fstr.+80%2C+73765+Neuhausen+auf+den+Fildern+Mehr+laden+Lege
+ nde+Drucken+K%C3%BCrzel+bei+einem+Spiel+u+%28U%29+Sportgerichtsurteil+%28b
+ est%C3%A4tigt%29+Annuliert+Annullierung+v+%28V%29+Verwaltungsentscheid+%28
+ best%C3%A4tigt%29+Absetzung+Spielabsetzung+w+%28W%29+Wertung+Spielinstanz+
+ %28best%C3%A4tigt%29+Ausfall+Spielausfall+t+%28T%29+Testspiel+%28best%C3%A
+ 4tigt%29+Abbruch+Spielabbruch+zg.+Diese+Mannschaft+wurde+zur%C3%BCckgezoge
+ n%2C+die+Ergebnisse+werden+aber+eingerechnet.+Nichtantritt+BEIDE+nicht+ang
+ etretene+Mannschaften+Nichtantritt+HEIM+nicht+angetreten+HEIM-Mannschaft+N
+ ichtantritt+GAST+nicht+angetreten+GAST-Mannschaft+nV+nach+Verl%C3%A4ngerun
+ g+nE+nach+Elfmeterschie%C3%9Fen+Sonstiges+%2A%2A+Die+Ansto%C3%9Fzeit+steht
+ +noch+nicht+fest+oder+ist+nicht+bekannt.+o.E.+Keine+Ergebnisanzeige%2C+da+
+ die+Staffel+nicht+im+Leistungsbetrieb+spielt.+oW+Mannschaften+mit+diesem+K
+ ennzeichen+spielen+au%C3%9Fer+Konkurrenz.+Ergebnis+best%C3%A4tigt+Live+Liv
+ eticker+SPIELFREI+An+diesem+Datum+hat+die+Mannschaft+spielfrei.+Spielberic
+ ht+vorhanden+Foto+oder+Video+vorhanden+Livestream+oder+Highlights+vorhande
+ n+vorl%C3%A4ufiges+Spiel\nQuelle: https://www.fussball.de/verein/fv-spfr-n
+ euhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
+LOCATION:Stadion Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fild
+ ern Mehr laden Legende Drucken Kürzel bei einem Spiel u (U) Sportgerichts
+ urteil (bestätigt) Annuliert Annullierung v (V) Verwaltungsentscheid (bes
+ tätigt) Absetzung Spielabsetzung w (W) Wertung Spielinstanz (bestätigt) 
+ Ausfall Spielausfall t (T) Testspiel (bestätigt) Abbruch Spielabbruch zg.
+  Diese Mannschaft wurde zurückgezogen\, die Ergebnisse werden aber einger
+ echnet. Nichtantritt BEIDE nicht angetretene Mannschaften Nichtantritt HEI
+ M nicht angetreten HEIM-Mannschaft Nichtantritt GAST nicht angetreten GAST
+ -Mannschaft nV nach Verlängerung nE nach Elfmeterschießen Sonstiges ** D
+ ie Anstoßzeit steht noch nicht fest oder ist nicht bekannt. o.E. Keine Er
+ gebnisanzeige\, da die Staffel nicht im Leistungsbetrieb spielt. oW Mannsc
+ haften mit diesem Kennzeichen spielen außer Konkurrenz. Ergebnis bestäti
+ gt Live Liveticker SPIELFREI An diesem Datum hat die Mannschaft spielfrei.
+  Spielbericht vorhanden Foto oder Video vorhanden Livestream oder Highligh
+ ts vorhanden vorläufiges Spiel
 END:VEVENT
 END:VCALENDAR
