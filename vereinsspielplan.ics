@@ -4,14 +4,6 @@ PRODID:-//FV Neuhausen//DE
 X-WR-CALNAME:FV Neuhausen Spiele
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:TSV Denkendorf - SGM Neuhausen/Wolfschlugen 1
-DTSTART;TZID=Europe/Berlin:20261205T121500
-DTEND;TZID=Europe/Berlin:20261205T141500
-UID:564541001@fv-neuhausen
-DESCRIPTION:Hallen-Bezirksturnier\nQuelle: https://www.fussball.de/verein/
- fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Herren FV Neuhausen - SC Geislingen
 DTSTART;TZID=Europe/Berlin:20261206T140000
 DTEND;TZID=Europe/Berlin:20261206T160000
@@ -223,13 +215,13 @@ DTEND;TZID=Europe/Berlin:20270120T220000
 UID:550004522@fv-neuhausen
 DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Kunstr
  asenplatz FV Germania Degerloch\, Königsträßle 15\, 70597 Stuttgart Son
- ntag\, 31.01.2027 - 12:00 Uhr\nGoogle Maps: https://www.google.com/maps/se
+ ntag\, 24.01.2027 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/se
  arch/?api=1&query=Kunstrasenplatz%2C+Kunstrasenplatz+FV+Germania+Degerloch
- %2C+K%C3%B6nigstr%C3%A4%C3%9Fle+15%2C+70597+Stuttgart+Sonntag%2C+31.01.202
- 7+-+12%3A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-
+ %2C+K%C3%B6nigstr%C3%A4%C3%9Fle+15%2C+70597+Stuttgart+Sonntag%2C+24.01.202
+ 7+-+14%3A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-
  wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Kunstrasenplatz\, Kunstrasenplatz FV Germania Degerloch\, Königs
- träßle 15\, 70597 Stuttgart Sonntag\, 31.01.2027 - 12:00 Uhr
+ träßle 15\, 70597 Stuttgart Sonntag\, 24.01.2027 - 14:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SV Bonlanden - SGM Neuhausen / Wolfschlugen
@@ -238,13 +230,13 @@ DTEND;TZID=Europe/Berlin:20270123T150000
 UID:550062064@fv-neuhausen
 DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Kunstr
  asenplatz SV Bonlanden Uhlbergschule\, Humboldtstr. 11\, 70794 Filderstadt
-  Mittwoch\, 17.03.2027 - 19:00 Uhr\nGoogle Maps: https://www.google.com/ma
- ps/search/?api=1&query=Kunstrasenplatz%2C+Kunstrasenplatz+SV+Bonlanden+Uhl
- bergschule%2C+Humboldtstr.+11%2C+70794+Filderstadt+Mittwoch%2C+17.03.2027+
- -+19%3A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wu
- erttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
+  Samstag\, 30.01.2027 - 15:00 Uhr\nGoogle Maps: https://www.google.com/map
+ s/search/?api=1&query=Kunstrasenplatz%2C+Kunstrasenplatz+SV+Bonlanden+Uhlb
+ ergschule%2C+Humboldtstr.+11%2C+70794+Filderstadt+Samstag%2C+30.01.2027+-+
+ 15%3A00+Uhr\nQuelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wuer
+ ttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Kunstrasenplatz\, Kunstrasenplatz SV Bonlanden Uhlbergschule\, Hu
- mboldtstr. 11\, 70794 Filderstadt Mittwoch\, 17.03.2027 - 19:00 Uhr
+ mboldtstr. 11\, 70794 Filderstadt Samstag\, 30.01.2027 - 15:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TV Kemnat - FV Neuhausen 2
@@ -402,6 +394,21 @@ DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Stadion Bempflingen\, Gr
  -wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Stadion Bempflingen\, Großbettlinger Str.\, 72658 Bempflingen So
  nntag\, 21.02.2027 - 14:00 Uhr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TSV Oberboihingen - SGM Neuhausen/Wolfschlugen 1
+DTSTART;TZID=Europe/Berlin:20270220T130000
+DTEND;TZID=Europe/Berlin:20270220T150000
+UID:550029222@fv-neuhausen
+DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Nebenp
+ latz Oberboihingen\, Neckarstr. 33\, 72644 Oberboihingen Mittwoch\, 17.03.
+ 2027 - 19:00 Uhr\nGoogle Maps: https://www.google.com/maps/search/?api=1&q
+ uery=Kunstrasenplatz%2C+Nebenplatz+Oberboihingen%2C+Neckarstr.+33%2C+72644
+ +Oberboihingen+Mittwoch%2C+17.03.2027+-+19%3A00+Uhr\nQuelle: https://www.f
+ ussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0A
+ G08LVUPGND5I
+LOCATION:Kunstrasenplatz\, Nebenplatz Oberboihingen\, Neckarstr. 33\, 7264
+ 4 Oberboihingen Mittwoch\, 17.03.2027 - 19:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herren TB Ruit - FV Neuhausen 2
