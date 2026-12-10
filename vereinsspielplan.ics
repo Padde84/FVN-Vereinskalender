@@ -225,12 +225,19 @@ LOCATION:Kunstrasenplatz\, Kunstrasenplatz SV Bonlanden Uhlbergschule\, Hu
  mboldtstr. 11\, 70794 Filderstadt Samstag\, 30.01.2027 - 15:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Absetzung TV Kemnat - FV Neuhausen 2
+SUMMARY:TV Kemnat - FV Neuhausen 2
 DTSTART;TZID=Europe/Berlin:20270124T140000
 DTEND;TZID=Europe/Berlin:20270124T160000
 UID:550004607@fv-neuhausen
-DESCRIPTION:Bezirksfreundschaftsspiele\nQuelle: https://www.fussball.de/ve
- rein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
+DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Sporta
+ nlage Scharnhauser Park\, Bonhoefferstr. 22\, 73760 Ostfildern Sonntag\, 3
+ 1.01.2027 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/search/?ap
+ i=1&query=Kunstrasenplatz%2C+Sportanlage+Scharnhauser+Park%2C+Bonhoefferst
+ r.+22%2C+73760+Ostfildern+Sonntag%2C+31.01.2027+-+14%3A00+Uhr\nQuelle: htt
+ ps://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO
+ 0000ALVV0AG08LVUPGND5I
+LOCATION:Kunstrasenplatz\, Sportanlage Scharnhauser Park\, Bonhoefferstr. 
+ 22\, 73760 Ostfildern Sonntag\, 31.01.2027 - 14:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SGM VfB Neuffen Täle 2 - SGM Neuhausen/Wolfschlugen 2
