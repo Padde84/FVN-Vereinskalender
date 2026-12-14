@@ -4,35 +4,6 @@ PRODID:-//FV Neuhausen//DE
 X-WR-CALNAME:FV Neuhausen Spiele
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:FV Neuhausen 2 - Hallenspiele 10 30-14 00 Uhr Egelseehallen
-DTSTART;TZID=Europe/Berlin:20261213T103000
-DTEND;TZID=Europe/Berlin:20261213T123000
-UID:550041247@fv-neuhausen
-DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Stadion Neuhausen\, Schl
- oßstr. 80\, 73765 Neuhausen auf den Fildern Mittwoch\, 06.01.2027 - 15:50
-  Uhr\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=Stadion
- +Neuhausen%2C+Schlo%C3%9Fstr.+80%2C+73765+Neuhausen+auf+den+Fildern+Mittwo
- ch%2C+06.01.2027+-+15%3A50+Uhr\nQuelle: https://www.fussball.de/verein/fv-
- spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
-LOCATION:Stadion Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fild
- ern Mittwoch\, 06.01.2027 - 15:50 Uhr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FV Neuhausen 1 - Hallenspiele 14 00-17 30 Uhr Egelseehalle
-DTSTART;TZID=Europe/Berlin:20261213T140000
-DTEND;TZID=Europe/Berlin:20261213T160000
-UID:550041246@fv-neuhausen
-DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Rasenplatz\, Nebenplatz 
- Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fildern Mittwoch\, 06
- .01.2027 - 12:30 Uhr\nGoogle Maps: https://www.google.com/maps/search/?api
- =1&query=Rasenplatz%2C+Nebenplatz+Neuhausen%2C+Schlo%C3%9Fstr.+80%2C+73765
- +Neuhausen+auf+den+Fildern+Mittwoch%2C+06.01.2027+-+12%3A30+Uhr\nQuelle: h
- ttps://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNA
- VO0000ALVV0AG08LVUPGND5I
-LOCATION:Rasenplatz\, Nebenplatz Neuhausen\, Schloßstr. 80\, 73765 Neuhau
- sen auf den Fildern Mittwoch\, 06.01.2027 - 12:30 Uhr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SSV Reutlingen 1905 Fußball 2 - FV Neuhausen 1
 DTSTART;TZID=Europe/Berlin:20270106T123000
 DTEND;TZID=Europe/Berlin:20270106T143000
@@ -261,6 +232,61 @@ DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Stadion Bempflingen\, Gr
  -wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Stadion Bempflingen\, Großbettlinger Str.\, 72658 Bempflingen So
  nntag\, 21.02.2027 - 14:00 Uhr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TSV Leinfelden - SGM Neuhausen / Wolfschlugen
+DTSTART;TZID=Europe/Berlin:20270220T120000
+DTEND;TZID=Europe/Berlin:20270220T140000
+UID:550061145@fv-neuhausen
+DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Kunstr
+ .pl.Sport-Freizeitz.Lein\, Randweg 10\, 70771 Leinfelden-Echterdingen Lege
+ nde Drucken Kürzel bei einem Spiel u (U) Sportgerichtsurteil (bestätigt)
+  Annuliert Annullierung v (V) Verwaltungsentscheid (bestätigt) Absetzung 
+ Spielabsetzung w (W) Wertung Spielinstanz (bestätigt) Ausfall Spielausfal
+ l t (T) Testspiel (bestätigt) Abbruch Spielabbruch zg. Diese Mannschaft w
+ urde zurückgezogen\, die Ergebnisse werden aber eingerechnet. Nichtantrit
+ t BEIDE nicht angetretene Mannschaften Nichtantritt HEIM nicht angetreten 
+ HEIM-Mannschaft Nichtantritt GAST nicht angetreten GAST-Mannschaft nV nach
+  Verlängerung nE nach Elfmeterschießen Sonstiges ** Die Anstoßzeit steh
+ t noch nicht fest oder ist nicht bekannt. o.E. Keine Ergebnisanzeige\, da 
+ die Staffel nicht im Leistungsbetrieb spielt. oW Mannschaften mit diesem K
+ ennzeichen spielen außer Konkurrenz. Ergebnis bestätigt Live Liveticker 
+ SPIELFREI An diesem Datum hat die Mannschaft spielfrei. Spielbericht vorha
+ nden Foto oder Video vorhanden Livestream oder Highlights vorhanden vorlä
+ ufiges Spiel\nGoogle Maps: https://www.google.com/maps/search/?api=1&query
+ =Kunstrasenplatz%2C+Kunstr.pl.Sport-Freizeitz.Lein%2C+Randweg+10%2C+70771+
+ Leinfelden-Echterdingen+Legende+Drucken+K%C3%BCrzel+bei+einem+Spiel+u+%28U
+ %29+Sportgerichtsurteil+%28best%C3%A4tigt%29+Annuliert+Annullierung+v+%28V
+ %29+Verwaltungsentscheid+%28best%C3%A4tigt%29+Absetzung+Spielabsetzung+w+%
+ 28W%29+Wertung+Spielinstanz+%28best%C3%A4tigt%29+Ausfall+Spielausfall+t+%2
+ 8T%29+Testspiel+%28best%C3%A4tigt%29+Abbruch+Spielabbruch+zg.+Diese+Mannsc
+ haft+wurde+zur%C3%BCckgezogen%2C+die+Ergebnisse+werden+aber+eingerechnet.+
+ Nichtantritt+BEIDE+nicht+angetretene+Mannschaften+Nichtantritt+HEIM+nicht+
+ angetreten+HEIM-Mannschaft+Nichtantritt+GAST+nicht+angetreten+GAST-Mannsch
+ aft+nV+nach+Verl%C3%A4ngerung+nE+nach+Elfmeterschie%C3%9Fen+Sonstiges+%2A%
+ 2A+Die+Ansto%C3%9Fzeit+steht+noch+nicht+fest+oder+ist+nicht+bekannt.+o.E.+
+ Keine+Ergebnisanzeige%2C+da+die+Staffel+nicht+im+Leistungsbetrieb+spielt.+
+ oW+Mannschaften+mit+diesem+Kennzeichen+spielen+au%C3%9Fer+Konkurrenz.+Erge
+ bnis+best%C3%A4tigt+Live+Liveticker+SPIELFREI+An+diesem+Datum+hat+die+Mann
+ schaft+spielfrei.+Spielbericht+vorhanden+Foto+oder+Video+vorhanden+Livestr
+ eam+oder+Highlights+vorhanden+vorl%C3%A4ufiges+Spiel\nQuelle: https://www.
+ fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0
+ AG08LVUPGND5I
+LOCATION:Kunstrasenplatz\, Kunstr.pl.Sport-Freizeitz.Lein\, Randweg 10\, 7
+ 0771 Leinfelden-Echterdingen Legende Drucken Kürzel bei einem Spiel u (U)
+  Sportgerichtsurteil (bestätigt) Annuliert Annullierung v (V) Verwaltungs
+ entscheid (bestätigt) Absetzung Spielabsetzung w (W) Wertung Spielinstanz
+  (bestätigt) Ausfall Spielausfall t (T) Testspiel (bestätigt) Abbruch Sp
+ ielabbruch zg. Diese Mannschaft wurde zurückgezogen\, die Ergebnisse werd
+ en aber eingerechnet. Nichtantritt BEIDE nicht angetretene Mannschaften Ni
+ chtantritt HEIM nicht angetreten HEIM-Mannschaft Nichtantritt GAST nicht a
+ ngetreten GAST-Mannschaft nV nach Verlängerung nE nach Elfmeterschießen 
+ Sonstiges ** Die Anstoßzeit steht noch nicht fest oder ist nicht bekannt.
+  o.E. Keine Ergebnisanzeige\, da die Staffel nicht im Leistungsbetrieb spi
+ elt. oW Mannschaften mit diesem Kennzeichen spielen außer Konkurrenz. Erg
+ ebnis bestätigt Live Liveticker SPIELFREI An diesem Datum hat die Mannsch
+ aft spielfrei. Spielbericht vorhanden Foto oder Video vorhanden Livestream
+  oder Highlights vorhanden vorläufiges Spiel
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TSV Oberboihingen - SGM Neuhausen/Wolfschlugen 1
