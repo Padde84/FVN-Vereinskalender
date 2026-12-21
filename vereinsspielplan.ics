@@ -249,6 +249,21 @@ LOCATION:Stadion Bempflingen\, Großbettlinger Str.\, 72658 Bempflingen So
  nntag\, 21.02.2027 - 14:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SGM TV Unterboihingen/TSV Köngen 2 - FV Neuhausen 1
+DTSTART;TZID=Europe/Berlin:20270220T110000
+DTEND;TZID=Europe/Berlin:20270220T130000
+UID:550041334@fv-neuhausen
+DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Kunstr
+ asen am Speck\, Speckweg 21\, 73240 Wendlingen am Neckar Samstag\, 27.02.2
+ 027 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/search/?api=1&qu
+ ery=Kunstrasenplatz%2C+Kunstrasen+am+Speck%2C+Speckweg+21%2C+73240+Wendlin
+ gen+am+Neckar+Samstag%2C+27.02.2027+-+14%3A00+Uhr\nQuelle: https://www.fus
+ sball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG0
+ 8LVUPGND5I
+LOCATION:Kunstrasenplatz\, Kunstrasen am Speck\, Speckweg 21\, 73240 Wendl
+ ingen am Neckar Samstag\, 27.02.2027 - 14:00 Uhr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TSV Leinfelden - SGM Neuhausen / Wolfschlugen
 DTSTART;TZID=Europe/Berlin:20270220T120000
 DTEND;TZID=Europe/Berlin:20270220T140000
