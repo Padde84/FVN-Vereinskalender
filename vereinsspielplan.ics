@@ -82,22 +82,29 @@ DTSTART;TZID=Europe/Berlin:20270123T133000
 DTEND;TZID=Europe/Berlin:20270123T153000
 UID:550003846@fv-neuhausen
 DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Wemble
- y-Kunstrasenplatz\, Jesinger Str. 105\, 73230 Kirchheim unter Teck Mittwoc
- h\, 03.02.2027 - 20:00 Uhr\nGoogle Maps: https://www.google.com/maps/searc
- h/?api=1&query=Kunstrasenplatz%2C+Wembley-Kunstrasenplatz%2C+Jesinger+Str.
- +105%2C+73230+Kirchheim+unter+Teck+Mittwoch%2C+03.02.2027+-+20%3A00+Uhr\nQ
- uelle: https://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/
- 00ES8GNAVO0000ALVV0AG08LVUPGND5I
+ y-Kunstrasenplatz\, Jesinger Str. 105\, 73230 Kirchheim unter Teck Samstag
+ \, 30.01.2027 - 11:30 Uhr\nGoogle Maps: https://www.google.com/maps/search
+ /?api=1&query=Kunstrasenplatz%2C+Wembley-Kunstrasenplatz%2C+Jesinger+Str.+
+ 105%2C+73230+Kirchheim+unter+Teck+Samstag%2C+30.01.2027+-+11%3A30+Uhr\nQue
+ lle: https://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00
+ ES8GNAVO0000ALVV0AG08LVUPGND5I
 LOCATION:Kunstrasenplatz\, Wembley-Kunstrasenplatz\, Jesinger Str. 105\, 7
- 3230 Kirchheim unter Teck Mittwoch\, 03.02.2027 - 20:00 Uhr
+ 3230 Kirchheim unter Teck Samstag\, 30.01.2027 - 11:30 Uhr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Absetzung TV Kemnat - FV Neuhausen 2
+SUMMARY:TV Kemnat - FV Neuhausen 2
 DTSTART;TZID=Europe/Berlin:20270124T140000
 DTEND;TZID=Europe/Berlin:20270124T160000
 UID:550004607@fv-neuhausen
-DESCRIPTION:Bezirksfreundschaftsspiele\nQuelle: https://www.fussball.de/ve
- rein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO0000ALVV0AG08LVUPGND5I
+DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Kunstrasenplatz\, Kunstr
+ asenplatz Scharnhausen\, Körschtalstr. 32\, 73760 Ostfildern Sonntag\, 31
+ .01.2027 - 14:00 Uhr\nGoogle Maps: https://www.google.com/maps/search/?api
+ =1&query=Kunstrasenplatz%2C+Kunstrasenplatz+Scharnhausen%2C+K%C3%B6rschtal
+ str.+32%2C+73760+Ostfildern+Sonntag%2C+31.01.2027+-+14%3A00+Uhr\nQuelle: h
+ ttps://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNA
+ VO0000ALVV0AG08LVUPGND5I
+LOCATION:Kunstrasenplatz\, Kunstrasenplatz Scharnhausen\, Körschtalstr. 3
+ 2\, 73760 Ostfildern Sonntag\, 31.01.2027 - 14:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SGM VfB Neuffen Täle 2 - SGM Neuhausen/Wolfschlugen 2
