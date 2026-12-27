@@ -376,6 +376,21 @@ LOCATION:Stadion Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fild
  ern Sonntag\, 28.02.2027 - 15:00 Uhr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FV Neuhausen 1 - TV Echterdingen 2
+DTSTART;TZID=Europe/Berlin:20270228T110000
+DTEND;TZID=Europe/Berlin:20270228T130000
+UID:550041341@fv-neuhausen
+DESCRIPTION:Bezirksfreundschaftsspiele\nSpielort: Rasenplatz\, Nebenplatz 
+ Neuhausen\, Schloßstr. 80\, 73765 Neuhausen auf den Fildern Samstag\, 06.
+ 03.2027 - 12:00 Uhr\nGoogle Maps: https://www.google.com/maps/search/?api=
+ 1&query=Rasenplatz%2C+Nebenplatz+Neuhausen%2C+Schlo%C3%9Fstr.+80%2C+73765+
+ Neuhausen+auf+den+Fildern+Samstag%2C+06.03.2027+-+12%3A00+Uhr\nQuelle: htt
+ ps://www.fussball.de/verein/fv-spfr-neuhausen-wuerttemberg/-/id/00ES8GNAVO
+ 0000ALVV0AG08LVUPGND5I
+LOCATION:Rasenplatz\, Nebenplatz Neuhausen\, Schloßstr. 80\, 73765 Neuhau
+ sen auf den Fildern Samstag\, 06.03.2027 - 12:00 Uhr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Herren FV Neuhausen 2 - SC Altbach
 DTSTART;TZID=Europe/Berlin:20270228T140000
 DTEND;TZID=Europe/Berlin:20270228T160000
